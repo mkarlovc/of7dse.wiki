@@ -2,6 +2,7 @@ It is hard to determine causality of phenomenons. What we can do is to observe e
 
 ## Data sources
 ### Spin
+Spin is a dataset by Republic of Slovenia, Ministry of Defence, Administration for civil protection and disaster relief. The data set is publicly available at (http://spin.sos112.si/spin2/javno/)  
 Get the data by:
 
 1. going to the app: http://spin.sos112.si/spin2/javno/
