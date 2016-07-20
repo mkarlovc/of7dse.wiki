@@ -11,6 +11,8 @@ Get the data by:
 4. copying GET request url from developement console
 5. replacing the day parameter and setting it to 100000, which gives data for more than 10 previous years (11.42)
 
+### Statistical office
+The from Republic of Slovenia, Statistical office is available at the following [source](pxweb.stat.si/pxweb/Diaalog/varval.asp?ma=2222001S&ti=&path=../Database/Ekonomsko/22_transport/07_22220_cestno_prometne_nesrece/&lang=2). 
 ## Exploratory analysis
 * Count the number of car accidents by years:
 `for i in {2000..2017} ; do printf $i'\t'; cat ../data/spin.csv | awk '$2 ~ /'$i'/' | wc -l; done`
