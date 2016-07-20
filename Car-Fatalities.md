@@ -1,4 +1,4 @@
-# of7dse
+It is hard to determine causality of phenomenons. What we can do is to observe events and analyse their co-occurrence. Another approach is to analyse the structure and composition of events to give more information about them. 
 
 ## Data sources
 ### Spin
