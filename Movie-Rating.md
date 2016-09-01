@@ -9,5 +9,6 @@ Get the latest [MovieLense](http://grouplens.org/datasets/movielens/) dataset:
 ## Generate (fake) gender data 
 
 * Get the number of users `wc -l ../data/ml-latest/users.csv`
-* Randomly generate gender attribute for users: `echo 'gender' > gender.csv`;`for i in {1..247753}; do echo $(($RANDOM % 2)); done >> ../data/ml-latest/gender.csv` (0m2.546s). 247753 is the number of users (lines-1) determined in the previous step.
+* Randomly generate gender attribute for users: `for i in {1..247753}; do echo $(($RANDOM % 2)); done >> ../data/ml-latest/gender.csv` (0m2.546s). 247753 is the number of users (lines-1) determined in the previous step.
 * Connect userId and gender: `paste -d',' users.csv gender.csv > users_gender.csv`
+* Add gender attribute to ratings: ``
